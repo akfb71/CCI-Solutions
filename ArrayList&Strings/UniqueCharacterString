@@ -1,6 +1,7 @@
 #determine if string has all unique characters
 #Assumptions : character encoding - ASCII
 #Complexity : O(N) if N<128 else O(1)
+#Testcases: EmptyString, len>128, include non ascii char, with repeated chars, unique char str
 class Solution:
     def uniqueCharStr(self, str):
         if len(str)>128:
